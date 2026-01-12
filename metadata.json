@@ -1,0 +1,7 @@
+{
+  "name": "Menu Meta",
+  "description": "تطبيق احترافي لعرض قوائم الطعام والأسعار مع إمكانية إدارة الوجبات بسهولة وحفظ البيانات.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

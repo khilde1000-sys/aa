@@ -1,0 +1,75 @@
+
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/dialog_bg"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:dir="rtl">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="إضافة وجبة جديدة"
+        android:textColor="@android:color/white"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="16dp"/>
+
+    <EditText
+        android:id="@+id/etName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="اسم الوجبة"
+        android:textColor="@android:color/white"
+        android:textColorHint="#556688"
+        android:backgroundTint="#00f2ff"/>
+
+    <EditText
+        android:id="@+id/etPrice"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="السعر بالدينار العراقي"
+        android:inputType="number"
+        android:textColor="@android:color/white"
+        android:textColorHint="#556688"
+        android:backgroundTint="#00f2ff"/>
+
+    <EditText
+        android:id="@+id/etDesc"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="الوصف"
+        android:textColor="@android:color/white"
+        android:textColorHint="#556688"
+        android:backgroundTint="#00f2ff"/>
+
+    <Button
+        android:id="@+id/btnSelectImg"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="اختيار صورة من المعرض"
+        android:layout_marginTop="12dp"
+        android:backgroundTint="#1a2b4d"
+        android:textColor="@android:color/white"/>
+
+    <ImageView
+        android:id="@+id/imgPreview"
+        android:layout_width="match_parent"
+        android:layout_height="120dp"
+        android:layout_marginTop="8dp"
+        android:scaleType="centerCrop"
+        android:visibility="visible" />
+
+    <Button
+        android:id="@+id/btnConfirm"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="حفظ الوجبة"
+        android:layout_marginTop="24dp"
+        android:backgroundTint="#ff0095"
+        android:textColor="@android:color/white"
+        android:textStyle="bold"/>
+
+</LinearLayout>
